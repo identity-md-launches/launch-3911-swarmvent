@@ -1,0 +1,24 @@
+{
+  "kind": "custom_token",
+  "token": {
+    "contract": "Swarmvent",
+    "name": "Swarmvent",
+    "symbol": "SWARMVENT",
+    "decimals": 18,
+    "constructorArgs": [],
+    "totalSupply": "1000000000000000000000000000"
+  },
+  "contracts": [],
+  "pool": {
+    "pairedCurrency": "0xd34a99bc0f67ae1bbd63c660e6d0b0dd03e263b7",
+    "fee": 12500,
+    "tickSpacing": 60,
+    "initialPrice": "79228162514264337593543950336"
+  },
+  "economics": {
+    "poolBps": 8000,
+    "initialMarketCapWei": "5126000000000000000000",
+    "remainderTo": "0xb978a2ebea607db5544e7243d629eabc08a860e2"
+  },
+  "notes": "Swarmvent is a fixed-supply ERC-20. Its constructor mints all 1,000,000,000 SWARMVENT to the deployer in a single mint."
+}
